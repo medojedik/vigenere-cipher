@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vigenere-cipher"
+version = "0.1.0"
+description = "Utilities for Vigenere cipher encryption/decryption and frequency analysis."
+requires-python = ">=3.9"
+authors = [ { name = "Eliska Kremenova" } ]
+license = { text = "Proprietary" }
+readme = "README.md"
+keywords = ["crypto", "vigenere", "frequency-analysis"]
+
+dependencies = ["pandas"]
+
+[tool.setuptools.packages.find]
+where = ["."]
